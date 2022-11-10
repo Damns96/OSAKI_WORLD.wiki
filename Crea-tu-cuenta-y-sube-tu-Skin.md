@@ -1,4 +1,4 @@
-TLauncher te permite utilizar skins personalizadas dentro del server, pero para ello necesitas una cuenta de TLauncher. Si decides utilizar una, aca te dejo los pasos para crear una cuenta.
+TLauncher te permite utilizar skins personalizadas dentro del server, pero para ello necesitas una cuenta de TLauncher. Por lo que recomendamos utilizar una, aca te dejo los pasos para crear una cuenta.
 
 > Tu skin puedes buscarla en google, o bien puedes usar este link que yo uso personalmente [https://es.namemc.com/minecraft-skins](https://es.namemc.com/minecraft-skins)
 > (Damns96)
