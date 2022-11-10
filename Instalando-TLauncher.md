@@ -39,4 +39,6 @@
 
 > Algunas veces la página de TLauncher aparece en ruso, calma ningun Crypto Miner ruso está tratando de hackearte, cambia el idioma como se muestra en la imagen de abajo: 
 
+### Y listo, ya tienes instalado TLauncher en tu PC. Ya puedes continuar con los demas pasos
+
 ![](https://github.com/Damns96/OSAKI_WORLD/blob/caad4e9fdff1eb87db6d0d5c4f9bcfa2a6525d93/Screenshot_20221110_034738.png)
