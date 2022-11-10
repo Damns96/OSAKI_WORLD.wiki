@@ -1,3 +1,5 @@
+Para poder comenzar a jugar necesitaras algunas cosas, aca te dejo los pasos para instalar lo necesario. 
+
 
 ### Instala Java - (si aun no lo tienes)
 
