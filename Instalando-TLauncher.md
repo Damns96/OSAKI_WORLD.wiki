@@ -19,8 +19,21 @@
 
 ![](https://github.com/Damns96/OSAKI_WORLD/blob/d9e0d1d11dc682ece82b1fd408c01c36db547c91/install%20step%201.png)
 
+4.
 
+![](https://github.com/Damns96/OSAKI_WORLD/blob/d9e0d1d11dc682ece82b1fd408c01c36db547c91/TLauncher%20-%20Terminos%20y%20condiciones.png)
 
+5.
+
+![](https://github.com/Damns96/OSAKI_WORLD/blob/d9e0d1d11dc682ece82b1fd408c01c36db547c91/TLauncher%20Opera.png)
+
+6.
+
+![](https://github.com/Damns96/OSAKI_WORLD/blob/d9e0d1d11dc682ece82b1fd408c01c36db547c91/TLauncher%20clean%20install.png)
+
+7.
+
+![](https://github.com/Damns96/OSAKI_WORLD/blob/d9e0d1d11dc682ece82b1fd408c01c36db547c91/TLauncher%20icono%20desktop.png)
 
 
 
