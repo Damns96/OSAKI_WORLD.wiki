@@ -3,7 +3,8 @@ TLauncher te permite utilizar skins personalizadas dentro del server, pero para 
 > Tu skin puedes buscarla en google, o bien puedes usar este link que yo uso personalmente [https://es.namemc.com/minecraft-skins](https://es.namemc.com/minecraft-skins)
 > (Damns96)
 
-* Ve a [https://tlauncher.org/en/](https://tlauncher.org/en/)
+
+* Como primer paso, ve a [https://tlauncher.org/en/](https://tlauncher.org/en/)
 
 1.
 
