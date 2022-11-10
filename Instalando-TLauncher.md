@@ -1,9 +1,9 @@
 
-### – Instala Java - (si aun no lo tienes)
+### Instala Java - (si aun no lo tienes)
 
 * Descarga e instala Java de su página: https://www.java.com/es/download/ - > Recuerda leer términos y condiciones del programa
 
-### – Instala TLauncher
+### Instala TLauncher
 
 * Descarga e instala TLauncher de su página: https://tlauncher.org/en/ - > Recuerda leer terminos y condiciones del programa 
 
